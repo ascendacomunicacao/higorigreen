@@ -1,0 +1,1 @@
+Deploy refeito em 02/12/2026 para limpar a fila do GitHub Pages.
